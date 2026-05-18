@@ -1,7 +1,9 @@
-<h1>Lista de Dados</h1>
-<div class="teste_containers">
-    <a href="/">Adicionar</a>
-    {{#each teste}}
-        <div>#{{this.id}}- <span class="bold">{{this.nome}} {{this.email}}</span></div>
-    {{/each}}
+<h1>Lista de Clientes</h1>
+
+<a href="/">Voltar</a>
+
+{{#each teste}}
+<div class="card">
+    <strong>{{this.id}}.</strong> {{this.nome}} - {{this.email}}
 </div>
+{{/each}}

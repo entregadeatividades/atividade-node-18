@@ -1,9 +1,13 @@
 <h1>Cadastro de Cliente</h1>
-<form action="/teste/insertteste" method="POST" class="form">
-<div class="form-control">
-    <label for="nome">Insira seu nome</label>
-    <input type="text" name="nome" placeholder="Insira seu nome">
-    <input type="text" name="email" placeholder="Insira seu E-mail">
-</div>
-<input type="submit" value="Cadastrar">
+
+<form action="/teste/insertteste" method="POST">
+    <label for="nome">Nome</label>
+    <input type="text" name="nome" id="nome" placeholder="Digite seu nome" required>
+
+    <label for="email">Email</label>
+    <input type="email" name="email" id="email" placeholder="Digite seu email" required>
+
+    <button type="submit">Cadastrar</button>
 </form>
+
+<a href="/teste">Ver lista de clientes</a>
